@@ -316,43 +316,7 @@ document.addEventListener("keydown", function (e) {
 });
 
 /* ---------- Booking form (opens the visitor's email app) ---------- */
-document
-  .getElementById("booking-form")
-  .addEventListener("submit", function (e) {
-    e.preventDefault();
-    const name = document.getElementById("bk-name").value.trim();
-    const email = document.getElementById("bk-email").value.trim();
-    const type = document.getElementById("bk-type").value;
-    const date = document.getElementById("bk-date").value;
-    const message = document.getElementById("bk-message").value.trim();
-
-    const subject = "Photoshoot booking request — " + type;
-    const body =
-      "Hi Renae,\n\n" +
-      "I'd like to book a photoshoot.\n\n" +
-      "Name: " +
-      name +
-      "\n" +
-      "Email: " +
-      email +
-      "\n" +
-      "Shoot type: " +
-      type +
-      "\n" +
-      "Preferred date: " +
-      (date || "Flexible") +
-      "\n\n" +
-      message +
-      "\n\nThanks!";
-    window.location.href =
-      "mailto:renaeknisely@yahoo.com?subject=" +
-      encodeURIComponent(subject) +
-      "&body=" +
-      encodeURIComponent(body);
-    document.getElementById("booking-note").hidden = false;
-  });
-
-  document.getElementById("booking-form").addEventListener("submit", function (e) {
+document.getElementById("booking-form").addEventListener("submit", function (e) {
   e.preventDefault();
   const name = document.getElementById("bk-name").value.trim();
   const email = document.getElementById("bk-email").value.trim();
@@ -365,7 +329,7 @@ document
   btn.disabled = true;
   btn.textContent = "Sending…";
 
-  emailjs.send("service_npr5tb6", "YOUR_BOOKING_TEMPLATE_ID", {
+  emailjs.send("service_npr5tb6", "KNISELYSPHOTOS_BOOKING_TEMPLATE_ID", {
     from_name: name,
     name: name,
     from_email: email,
@@ -386,7 +350,7 @@ document
     btn.disabled = false;
     btn.textContent = "Send booking request";
   });
-})
+});
 
 /* ---------- Footer year ---------- */
 document.getElementById("year").textContent = new Date().getFullYear();
