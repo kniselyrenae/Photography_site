@@ -329,7 +329,7 @@ document.getElementById("booking-form").addEventListener("submit", function (e) 
   btn.disabled = true;
   btn.textContent = "Sending…";
 
-  emailjs.send("service_npr5tb6", "KNISELYSPHOTOS_BOOKING_TEMPLATE_ID", {
+  emailjs.send("service_npr5tb6", "template_xt7vgna", {
     from_name: name,
     name: name,
     from_email: email,
@@ -337,7 +337,7 @@ document.getElementById("booking-form").addEventListener("submit", function (e) 
     reply_to: email,
     shoot_type: type,
     preferred_date: date || "Flexible",
-    message: message
+    message: "Shoot type: " + type + "\nPreferred date: " + (date || "Flexible") + "\n\n" + message
   }).then(function () {
     note.textContent = "Thanks! Your booking request is on its way — I'll get back to you soon.";
     note.hidden = false;
