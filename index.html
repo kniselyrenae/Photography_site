@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kniselys.photos — Photography by Renae Knisely</title>
+  <meta name="description" content="Photography by Renae Knisely — family sessions, cars, nature, and travel. Based in Orlando, Florida. Book a photoshoot.">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@5/dist/email.min.js"></script>
+<script>
+  (function () {
+    emailjs.init({ publicKey: "0uqcOdiWBBwmNBC9e" });
+  })();
+</script>
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="logo" href="#">Kniselys<span>.photos</span></a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="#gallery-section">Gallery</a>
+        <a href="#sessions">Sessions</a>
+        <a href="#about">About</a>
+        <a href="#book">Book</a>
+      </nav>
+      <a class="btn header-cta" href="#book">Book a Shoot</a>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <img class="hero-img" src="assets/images/photo-03.jpg" alt="A father and his young son sliding down a big metal slide together, both smiling">
+    <div class="hero-content">
+      <h1>Real moments, not poses.</h1>
+      <p>Photography by Renae Knisely — family sessions, cars, nature, and travel, from Northern Virginia to Orlando, Florida.</p>
+      <div class="hero-actions">
+        <a class="btn" href="#gallery-section">View the gallery</a>
+        <a class="btn ghost" href="#book">Book a Shoot</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Gallery -->
+  <section id="gallery-section">
+    <div class="wrap">
+      <h2>Gallery</h2>
+      <p class="lead">A look at recent work — family, nature, cars, pets, and places. Tap any photo to see it bigger, with a link to the original Instagram post.</p>
+      <div class="filters" id="filters" role="group" aria-label="Filter gallery by category"></div>
+      <p class="gallery-count" id="gallery-count"></p>
+      <div class="gallery" id="gallery"></div>
+    </div>
+  </section>
+
+  <!-- Sessions / packages -->
+  <section class="sessions" id="sessions">
+    <div class="wrap">
+      <h2>Photo sessions</h2>
+      <p class="lead">Three ways to work together. Every session is relaxed and unposed — just real moments, captured well.</p>
+      <div class="package-grid">
+        <article class="package">
+          <h3>Family Session</h3>
+          <p class="price">Contact for pricing</p>
+          <p>A relaxed family session — kids, parents, grandparents, and all the in-between moments. Outdoors, at home, or somewhere that means something to you.</p>
+          <a class="btn" href="#book">Book a family session</a>
+        </article>
+        <article class="package">
+          <h3>Mini Session</h3>
+          <p class="price">Contact for pricing</p>
+          <p>Short and sweet — a quick session for a few favorite shots. Great for updated family photos, a holiday card, or a first try at a shoot.</p>
+          <a class="btn" href="#book">Book a mini session</a>
+        </article>
+        <article class="package">
+          <h3>Adventure &amp; Auto</h3>
+          <p class="price">Contact for pricing</p>
+          <p>Out on the trail, on the road, or with your ride — cars, off-road adventures, and wide-open places, photographed as they happen.</p>
+          <a class="btn" href="#book">Book an adventure shoot</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about">
+    <div class="wrap about-grid">
+      <div>
+        <h2>About Renae</h2>
+        <p>Renae is a photographer who moved from Northern Virginia to Orlando, Florida — and her camera came along for the whole trip.</p>
+        <p>She photographs the things she loves: family sessions, cars, nature, travel, and everyday adventures. Her style is simple — real moments, not poses. No stiff setups, just people (and pets) being themselves, in places that matter to them.</p>
+        <p>If you'd like to book a shoot, or just want to see more of her work, find her on Instagram at <a href="https://www.instagram.com/kniselys.photos" target="_blank" rel="noopener">@kniselys.photos</a>.</p>
+        <p class="contact-line">Email: <a href="mailto:renaeknisely@yahoo.com">renaeknisely@yahoo.com</a></p>
+      </div>
+      <img src="assets/images/photo-02.jpg" alt="A young child silhouetted against a warm sunset on a porch">
+    </div>
+  </section>
+
+  <!-- Booking -->
+  <section class="booking" id="book">
+    <div class="wrap booking-grid">
+      <div>
+        <h2>Book a shoot</h2>
+        <p class="lead">Tell me a little about what you have in mind, and I'll get back to you. The form opens your email app with a message ready to send to Renae.</p>
+        <div class="dm-box">
+          <p>Prefer Instagram? You can also book by DM:</p>
+          <a class="btn ghost" href="https://www.instagram.com/kniselys.photos" target="_blank" rel="noopener">DM on Instagram</a>
+        </div>
+      </div>
+      <form class="booking-form" id="booking-form">
+        <label>Your name
+          <input type="text" id="bk-name" name="name" required autocomplete="name" placeholder="Your full name">
+        </label>
+        <label>Your email
+          <input type="email" id="bk-email" name="email" required autocomplete="email" placeholder="you@example.com">
+        </label>
+        <label>Shoot type
+          <select id="bk-type" name="type">
+            <option>Family Session</option>
+            <option>Mini Session</option>
+            <option>Adventure &amp; Auto</option>
+            <option>Something else</option>
+          </select>
+        </label>
+        <label>Preferred date
+          <input type="date" id="bk-date" name="date">
+        </label>
+        <label>Tell me about your shoot
+          <textarea id="bk-message" name="message" rows="4" placeholder="Where, who, and what kind of photos are you hoping for?"></textarea>
+        </label>
+        <button class="btn" type="submit">Send booking request</button>
+        <p class="booking-note" id="booking-note" hidden>Your email app should have opened with the message ready to send. If it didn't, email <a href="mailto:renaeknisely@yahoo.com">renaeknisely@yahoo.com</a> directly, or DM <a href="https://www.instagram.com/kniselys.photos" target="_blank" rel="noopener">@kniselys.photos</a>.</p>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>&copy; <span id="year">2026</span> Renae Knisely — Kniselys.photos &nbsp;·&nbsp; <a href="https://www.instagram.com/kniselys.photos" target="_blank" rel="noopener">@kniselys.photos on Instagram</a> &nbsp;·&nbsp; <a href="mailto:renaeknisely@yahoo.com">renaeknisely@yahoo.com</a></p>
+    </div>
+  </footer>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-label="Photo viewer">
+    <button class="lb-btn" id="lightbox-close" type="button" aria-label="Close">&times;</button>
+    <button class="lb-btn" id="lightbox-prev" type="button" aria-label="Previous photo">&#8249;</button>
+    <button class="lb-btn" id="lightbox-next" type="button" aria-label="Next photo">&#8250;</button>
+    <figure>
+      <img id="lightbox-img" src="assets/images/photo-01.jpg" alt="">
+      <figcaption>
+        <span class="photo-title" id="lightbox-title"></span><br>
+        <span class="photo-cat" id="lightbox-meta"></span><br>
+        <a class="lightbox-ig" id="lightbox-ig" href="https://www.instagram.com/kniselys.photos" target="_blank" rel="noopener">View on Instagram &nearr;</a>
+      </figcaption>
+    </figure>
+  </div>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
